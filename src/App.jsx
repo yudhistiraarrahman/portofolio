@@ -8,7 +8,7 @@ import ProjectDemoPage from './pages/ProjectDemoPage';
 export default function App() {
   return (
     <LanguageProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <div className="flex min-h-screen flex-col bg-[#0C0D0F] text-[#EAEAE6]">
           <Navbar />
           <div className="flex-1">

@@ -34,7 +34,7 @@ export default function ProjectDemoPage() {
           {lang === 'id' ? 'Proyek tidak ditemukan' : 'Project not found'}
         </h1>
         <a
-          href="/"
+          href={import.meta.env.BASE_URL}
           onClick={(e) => {
             e.preventDefault();
             navigateWithViewTransition(navigate, '/');
@@ -55,7 +55,7 @@ export default function ProjectDemoPage() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         {/* Back Link */}
         <a
-          href="/#projects"
+          href={`${import.meta.env.BASE_URL}#projects`}
           onClick={(e) => {
             e.preventDefault();
             navigateWithViewTransition(navigate, '/#projects');
@@ -240,7 +240,7 @@ export default function ProjectDemoPage() {
             {otherProjects.map((other) => (
               <a
                 key={other.slug}
-                href={`/project/${other.slug}`}
+                href={`${import.meta.env.BASE_URL}project/${other.slug}`}
                 onClick={(e) => {
                   e.preventDefault();
                   navigateWithViewTransition(navigate, `/project/${other.slug}`);

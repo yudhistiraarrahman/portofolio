@@ -123,7 +123,7 @@ export default function Hero() {
               <div className="flex items-center gap-4 border-b border-[#232730] p-4">
                 <div className="overflow-hidden rounded border border-[#232730]">
                   <img
-                    src="/profile.jpg"
+                    src={`${import.meta.env.BASE_URL}profile.jpg`}
                     alt={profileData.name}
                     width={408}
                     height={612}

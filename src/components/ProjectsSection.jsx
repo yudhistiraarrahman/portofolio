@@ -166,7 +166,7 @@ export default function ProjectsSection({ selectedSkill, onClearSkill }) {
 
                       <footer className="mt-6 flex flex-wrap items-center gap-3 pt-2">
                         <a
-                          href={`/project/${project.slug}`}
+                          href={`${import.meta.env.BASE_URL}project/${project.slug}`}
                           onClick={(e) => openCaseStudy(e, project.slug)}
                           className="inline-flex items-center justify-center gap-2 rounded-md bg-[#0C0D0F] px-4 py-2.5 text-xs font-semibold text-[#EAEAE6] transition hover:bg-[#1E2128] active:scale-[0.98] sm:text-sm"
                         >
