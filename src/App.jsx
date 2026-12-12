@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { HashRouter, Routes, Route } from 'react-router-dom';
 import { LanguageProvider } from './context/LanguageContext';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
@@ -8,7 +8,7 @@ import ProjectDemoPage from './pages/ProjectDemoPage';
 export default function App() {
   return (
     <LanguageProvider>
-      <BrowserRouter basename={import.meta.env.BASE_URL}>
+      <HashRouter>
         <div className="flex min-h-screen flex-col bg-[#0C0D0F] text-[#EAEAE6]">
           <Navbar />
           <div className="flex-1">
@@ -19,7 +19,7 @@ export default function App() {
           </div>
           <Footer />
         </div>
-      </BrowserRouter>
+      </HashRouter>
     </LanguageProvider>
   );
 }
