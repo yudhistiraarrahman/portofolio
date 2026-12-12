@@ -159,7 +159,7 @@ export default function ProjectsSection({ selectedSkill, onClearSkill }) {
                           {project.title}
                         </h3>
 
-                        <p className="mt-3 max-w-[60ch] text-sm leading-relaxed text-[#9A9CA2]">
+                        <p className="mt-3 max-w-[60ch] text-sm leading-relaxed text-[#E2E2E2]">
                           {t(project.description)}
                         </p>
                       </div>
@@ -195,7 +195,7 @@ export default function ProjectsSection({ selectedSkill, onClearSkill }) {
                         <p className="mb-2.5 font-mono text-[11px] font-semibold tracking-wider text-[#5C6068] uppercase">
                           {t(uiText.demoPage.featuresTitle)}
                         </p>
-                        <ul className="space-y-2 text-xs leading-relaxed text-[#9A9CA2] sm:text-sm">
+                        <ul className="space-y-2 text-xs leading-relaxed text-[#E2E2E2] sm:text-sm">
                           {project.features.slice(0, isLeadCard ? 3 : 2).map((feat, fIdx) => (
                             <li key={fIdx} className="flex items-start gap-2.5">
                               <span

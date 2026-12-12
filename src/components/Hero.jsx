@@ -82,7 +82,7 @@ export default function Hero() {
             </p>
 
             <p
-              className="hero-stagger mt-5 max-w-[60ch] text-base leading-relaxed text-[#9A9CA2] sm:text-lg"
+              className="hero-stagger mt-5 max-w-[60ch] text-base leading-relaxed text-[#E2E2E2] sm:text-lg"
               style={{ animationDelay: '210ms' }}
             >
               {t(profileData.heroBio)}

@@ -75,7 +75,7 @@ export default function Contact() {
                 {t(uiText.contact.title)}
               </h2>
             </div>
-            <p className="max-w-md text-sm text-[#9A9CA2] sm:text-right">
+            <p className="max-w-md text-sm text-[#E2E2E2] sm:text-right">
               {t(uiText.contact.subtitle)}
             </p>
           </div>

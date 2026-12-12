@@ -22,7 +22,7 @@ export default function Experience() {
                 {t(uiText.experience.title)}
               </h2>
             </div>
-            <p className="max-w-md text-sm text-[#9A9CA2] sm:text-right">
+            <p className="max-w-md text-sm text-[#E2E2E2] sm:text-right">
               {t(uiText.experience.subtitle)}
             </p>
           </div>
@@ -56,7 +56,7 @@ export default function Experience() {
                     <h3 className="font-display mt-2 text-base font-bold text-[#EAEAE6]">
                       {t(exp.role)}
                     </h3>
-                    <p className="mt-1 text-xs font-medium text-[#9A9CA2]">{exp.company}</p>
+                    <p className="mt-1 text-xs font-medium text-[#E2E2E2]">{exp.company}</p>
                   </button>
                 );
               })}
@@ -82,7 +82,7 @@ export default function Experience() {
                 {activeExp.company}
               </p>
 
-              <ul className="mt-6 space-y-3 text-sm leading-relaxed text-[#C4C5C9]">
+              <ul className="mt-6 space-y-3 text-sm leading-relaxed text-[#E2E2E2]">
                 {activeExp.points.map((point, pIdx) => (
                   <li key={pIdx} className="flex items-start gap-3">
                     <span className="mt-2.5 h-1.5 w-1.5 shrink-0 bg-[#B8F255]" aria-hidden="true" />

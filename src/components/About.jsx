@@ -19,7 +19,7 @@ export default function About() {
                 {t(uiText.about.title)}
               </h2>
             </div>
-            <p className="max-w-md text-sm text-[#9A9CA2] sm:text-right">
+            <p className="max-w-md text-sm text-[#E2E2E2] sm:text-right">
               {t(uiText.about.subtitle)}
             </p>
           </div>
@@ -28,7 +28,7 @@ export default function About() {
         <div className="grid gap-10 lg:grid-cols-12">
           {/* Narrative & Focus Areas */}
           <Reveal delay={60} className="space-y-8 lg:col-span-7">
-            <div className="max-w-[62ch] space-y-4 text-sm leading-relaxed text-[#C4C5C9] sm:text-base">
+            <div className="max-w-[62ch] space-y-4 text-sm leading-relaxed text-[#E2E2E2] sm:text-base">
               {profileData.aboutParagraphs.map((para, idx) => (
                 <p key={idx}>{t(para)}</p>
               ))}
@@ -99,7 +99,7 @@ export default function About() {
                   <dt className="font-mono text-xs text-[#6E717A] uppercase">
                     {t(uiText.about.thesisLabel)}
                   </dt>
-                  <dd className="mt-1.5 text-sm leading-relaxed text-[#C4C5C9]">
+                  <dd className="mt-1.5 text-sm leading-relaxed text-[#E2E2E2]">
                     {t(profileData.education.thesis)}
                   </dd>
                 </div>

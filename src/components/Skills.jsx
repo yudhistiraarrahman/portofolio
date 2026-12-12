@@ -33,7 +33,7 @@ export default function Skills({ selectedSkill, onSelectSkill }) {
               </h2>
             </div>
             <div className="sm:text-right">
-              <p className="max-w-md text-sm text-[#9A9CA2]">
+              <p className="max-w-md text-sm text-[#E2E2E2]">
                 {t(uiText.skills.subtitle)}
               </p>
               <p className="mt-1 font-mono text-[11px] text-[#B8F255]">

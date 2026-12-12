@@ -4,6 +4,6 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig(({ command }) => ({
-  base: command === 'build' ? '/Web-Portofolio/' : '/',
+  base: command === 'build' ? '/portofolio/' : '/',
   plugins: [react(), tailwindcss()],
 }))

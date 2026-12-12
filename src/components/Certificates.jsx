@@ -20,7 +20,7 @@ export default function Certificates() {
                 {t(uiText.certificates.title)}
               </h2>
             </div>
-            <p className="max-w-md text-sm text-[#9A9CA2] sm:text-right">
+            <p className="max-w-md text-sm text-[#E2E2E2] sm:text-right">
               {t(uiText.certificates.subtitle)}
             </p>
           </div>
